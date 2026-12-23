@@ -4,4 +4,4 @@ A prototype that reimagines ordering at Ho Foods through Taiwanese breakfast-sho
 
 Design concept by Ann Liao, not affiliated with Ho Foods.
 
-Try the prototype: https://yliao14.github.io/ho-foods-order-sheet/ 
+Try the prototype: https://yliao14.github.io/ho-foods-order-sheet/
